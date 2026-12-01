@@ -1,0 +1,22 @@
+{
+  "ds-arrays": 84,
+  "ds-linked-lists": 73,
+  "ds-stacks-queues": 80,
+  "ds-trees": 76,
+  "math-algebra": 80,
+  "math-discrete": 88,
+  "math-logic": 79,
+  "ml-basics": 78,
+  "ml-classification": 73,
+  "ml-evaluation": 82,
+  "ml-regression": 76,
+  "python-conditions": 87,
+  "python-data-types": 80,
+  "python-functions": 71,
+  "python-loops-practice": 73,
+  "python-loops": 75,
+  "python-variables": 88,
+  "stats-descriptive": 77,
+  "stats-hypothesis": 83,
+  "stats-probability": 86
+}
